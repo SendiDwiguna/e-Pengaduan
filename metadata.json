@@ -1,0 +1,5 @@
+{
+  "name": "Aplikasi Pengaduan Sarana Sekolah",
+  "description": "Sistem informasi pengaduan sarana dan prasarana sekolah untuk siswa SMK, dilengkapi dengan fitur pelaporan, pemantauan status, dan umpan balik admin.",
+  "requestFramePermissions": []
+}
